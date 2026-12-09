@@ -3,7 +3,7 @@
 #   irm <update url>/install.ps1 | iex
 #
 # Rendered by `cargo xtask assemble` from release/install.ps1.in; Install-Agentkit holds the values of
-# one distribution and release. Behaviour: docs/spec/contracts/self-update.md section 9.
+# one distribution and release. Behaviour: openspec/reference/contracts/self-update.md section 9.
 # Input comes only from the environment (and git's credential helpers for a download that needs a
 # sign-in): AGENTKIT_INSTALL_VERSION, AGENTKIT_INSTALL_URL,
 # AGENTKIT_INSTALL_VERSION_URL, AGENTKIT_TOKEN_<HOST>, AGENTKIT_USER_<HOST>, AGENTKIT_NO_SETUP,
@@ -697,7 +697,7 @@ function Install-Agentkit {
         return
     }
     $S = @{
-        Version      = '0.1.2'
+        Version      = '0.1.3'
         Distribution = 'nepocute'
         UpdateUrl    = 'https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases'
         VersionUrl   = 'https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases/v{version}'

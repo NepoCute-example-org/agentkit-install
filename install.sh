@@ -4,7 +4,7 @@
 #   curl -fsSL <update url>/install.sh | sh
 #
 # Rendered by `cargo xtask assemble` from release/install.sh.in; ak_baked holds the values of one
-# distribution and release. Behaviour: docs/spec/contracts/self-update.md section 9.
+# distribution and release. Behaviour: openspec/reference/contracts/self-update.md section 9.
 # Input comes only from the environment (and ~/.netrc and git's credential helpers for a download
 # that needs a sign-in): AGENTKIT_INSTALL_VERSION,
 # AGENTKIT_INSTALL_URL, AGENTKIT_INSTALL_VERSION_URL, AGENTKIT_TOKEN_<HOST>, AGENTKIT_USER_<HOST>,
@@ -13,7 +13,7 @@
 # The whole script is functions; the last line calls main, so a truncated download runs nothing.
 
 ak_baked() {
-  AK_VERSION='0.1.2'
+  AK_VERSION='0.1.3'
   AK_DISTRIBUTION='nepocute'
   AK_UPDATE_URL='https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases'
   AK_VERSION_URL='https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases/v{version}'
