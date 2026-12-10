@@ -697,7 +697,7 @@ function Install-Agentkit {
         return
     }
     $S = @{
-        Version      = '0.1.3'
+        Version      = '0.1.4'
         Distribution = 'nepocute'
         UpdateUrl    = 'https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases'
         VersionUrl   = 'https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases/v{version}'

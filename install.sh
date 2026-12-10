@@ -13,7 +13,7 @@
 # The whole script is functions; the last line calls main, so a truncated download runs nothing.
 
 ak_baked() {
-  AK_VERSION='0.1.3'
+  AK_VERSION='0.1.4'
   AK_DISTRIBUTION='nepocute'
   AK_UPDATE_URL='https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases'
   AK_VERSION_URL='https://raw.githubusercontent.com/NepoCute-example-org/agentkit/releases/v{version}'
